@@ -1,0 +1,58 @@
+[
+ {
+  "d": 3,
+  "batch_us_per_shot": 0.2672850999942966,
+  "batch_us_per_round": 0.0890950333314322,
+  "single_us_per_shot": 5.804836250035805,
+  "single_us_per_round": 1.9349454166786018
+ },
+ {
+  "d": 5,
+  "batch_us_per_shot": 2.1777607499984697,
+  "batch_us_per_round": 0.43555214999969394,
+  "single_us_per_shot": 8.713088499973765,
+  "single_us_per_round": 1.742617699994753
+ },
+ {
+  "d": 7,
+  "batch_us_per_shot": 6.64122179999822,
+  "batch_us_per_round": 0.9487459714283172,
+  "single_us_per_shot": 9.623761499994998,
+  "single_us_per_round": 1.3748230714278569
+ },
+ {
+  "d": 9,
+  "batch_us_per_shot": 14.815862099999322,
+  "batch_us_per_round": 1.6462068999999246,
+  "single_us_per_shot": 19.52757899999824,
+  "single_us_per_round": 2.1697309999998047
+ },
+ {
+  "d": 11,
+  "batch_us_per_shot": 28.633414700004778,
+  "batch_us_per_round": 2.6030377000004346,
+  "single_us_per_shot": 30.187722499988467,
+  "single_us_per_round": 2.7443384090898606
+ },
+ {
+  "d": 15,
+  "batch_us_per_shot": 86.89794125001526,
+  "batch_us_per_round": 5.793196083334351,
+  "single_us_per_shot": 91.05349150001985,
+  "single_us_per_round": 6.070232766667989
+ },
+ {
+  "d": 19,
+  "batch_us_per_shot": 174.3792192500564,
+  "batch_us_per_round": 9.17785364473981,
+  "single_us_per_shot": 194.10486099997115,
+  "single_us_per_round": 10.216045315787955
+ },
+ {
+  "d": 23,
+  "batch_us_per_shot": 323.1075499999747,
+  "batch_us_per_round": 14.048154347824987,
+  "single_us_per_shot": 311.71897224999157,
+  "single_us_per_round": 13.552998793477894
+ }
+]

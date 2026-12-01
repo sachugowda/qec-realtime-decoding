@@ -1,0 +1,222 @@
+[
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.01,
+  "decoder": "BP",
+  "trials": 30000,
+  "block_fail": 62,
+  "p_block": 0.0020666666666666667,
+  "p_logical": 0.00017238557065901716,
+  "us_per_decode": 32.87440439999353,
+  "bp_nonconverged": 62
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.01,
+  "decoder": "BP-OSD0",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 33.39135266665897,
+  "bp_nonconverged": 62
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.01,
+  "decoder": "BP-OSD-CS4",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 34.51476380000761,
+  "bp_nonconverged": 62
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.01,
+  "decoder": "BP-OSD-CS10",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 34.39954539999045,
+  "bp_nonconverged": 62
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.02,
+  "decoder": "BP",
+  "trials": 30000,
+  "block_fail": 379,
+  "p_block": 0.012633333333333333,
+  "p_logical": 0.001058923312936888,
+  "us_per_decode": 54.347693200017964,
+  "bp_nonconverged": 379
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.02,
+  "decoder": "BP-OSD0",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 55.23108129997875,
+  "bp_nonconverged": 379
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.02,
+  "decoder": "BP-OSD-CS4",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 70.24570193335767,
+  "bp_nonconverged": 379
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.02,
+  "decoder": "BP-OSD-CS10",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 68.38930776667003,
+  "bp_nonconverged": 379
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.03,
+  "decoder": "BP",
+  "trials": 30000,
+  "block_fail": 1025,
+  "p_block": 0.034166666666666665,
+  "p_logical": 0.0028928071163165647,
+  "us_per_decode": 95.06296003330353,
+  "bp_nonconverged": 1025
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.03,
+  "decoder": "BP-OSD0",
+  "trials": 30000,
+  "block_fail": 5,
+  "p_block": 0.00016666666666666666,
+  "p_logical": 1.3889949958656445e-05,
+  "us_per_decode": 104.77000153333005,
+  "bp_nonconverged": 1025
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.03,
+  "decoder": "BP-OSD-CS4",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 137.23154909999997,
+  "bp_nonconverged": 1025
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.03,
+  "decoder": "BP-OSD-CS10",
+  "trials": 30000,
+  "block_fail": 0,
+  "p_block": 0.0,
+  "p_logical": 0.0,
+  "us_per_decode": 133.96142183333382,
+  "bp_nonconverged": 1025
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.04,
+  "decoder": "BP",
+  "trials": 30000,
+  "block_fail": 2052,
+  "p_block": 0.0684,
+  "p_logical": 0.005886915553412919,
+  "us_per_decode": 178.25989186673135,
+  "bp_nonconverged": 2052
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.04,
+  "decoder": "BP-OSD0",
+  "trials": 30000,
+  "block_fail": 55,
+  "p_block": 0.0018333333333333333,
+  "p_logical": 0.0001529063041167955,
+  "us_per_decode": 181.40473003334657,
+  "bp_nonconverged": 2052
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.04,
+  "decoder": "BP-OSD-CS4",
+  "trials": 30000,
+  "block_fail": 9,
+  "p_block": 0.0003,
+  "p_logical": 2.50034381590325e-05,
+  "us_per_decode": 243.42962176669545,
+  "bp_nonconverged": 2052
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.04,
+  "decoder": "BP-OSD-CS10",
+  "trials": 30000,
+  "block_fail": 9,
+  "p_block": 0.0003,
+  "p_logical": 2.50034381590325e-05,
+  "us_per_decode": 253.80490589995097,
+  "bp_nonconverged": 2052
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.05,
+  "decoder": "BP",
+  "trials": 30000,
+  "block_fail": 4174,
+  "p_block": 0.13913333333333333,
+  "p_logical": 0.012407027333685705,
+  "us_per_decode": 297.42398449998245,
+  "bp_nonconverged": 4174
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.05,
+  "decoder": "BP-OSD0",
+  "trials": 30000,
+  "block_fail": 386,
+  "p_block": 0.012866666666666667,
+  "p_logical": 0.0010785978260579032,
+  "us_per_decode": 331.94137570011907,
+  "bp_nonconverged": 4174
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.05,
+  "decoder": "BP-OSD-CS4",
+  "trials": 30000,
+  "block_fail": 114,
+  "p_block": 0.0038,
+  "p_logical": 0.00031721953715246887,
+  "us_per_decode": 458.4259593000818,
+  "bp_nonconverged": 4174
+ },
+ {
+  "code": "twogross_288_12_18",
+  "p": 0.05,
+  "decoder": "BP-OSD-CS10",
+  "trials": 30000,
+  "block_fail": 114,
+  "p_block": 0.0038,
+  "p_logical": 0.00031721953715246887,
+  "us_per_decode": 473.69546760006455,
+  "bp_nonconverged": 4174
+ }
+]
